@@ -1,0 +1,2436 @@
+{
+  "cachedAt": "2026-05-29T05:51:05.564Z",
+  "params": {
+    "from": "INMUN",
+    "to": "AEJEA",
+    "container": "20GP"
+  },
+  "rates": [
+    {
+      "general": {
+        "shipmentId": "56897591",
+        "validityFrom": "2026-05-27",
+        "validityTo": "2026-06-10",
+        "individual": false,
+        "totalPrice": 4270,
+        "totalCurrency": "USD",
+        "totalTransitTime": 15,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Evergreen",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3376,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3926,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 12
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897598",
+        "validityFrom": "2026-05-28",
+        "validityTo": "2026-06-11",
+        "individual": false,
+        "totalPrice": 4515,
+        "totalCurrency": "USD",
+        "totalTransitTime": 15,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "RCL",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3621,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4171,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 12
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897596",
+        "validityFrom": "2026-05-25",
+        "validityTo": "2026-06-08",
+        "individual": false,
+        "totalPrice": 4559,
+        "totalCurrency": "USD",
+        "totalTransitTime": 16,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "CMA CGM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3665,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4215,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897585",
+        "validityFrom": "2026-05-19",
+        "validityTo": "2026-06-02",
+        "individual": false,
+        "totalPrice": 4753,
+        "totalCurrency": "USD",
+        "totalTransitTime": 17,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Emirates",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3859,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4409,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897595",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 5247,
+        "totalCurrency": "USD",
+        "totalTransitTime": 16,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "ANL",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4353,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4903,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897593",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 5074,
+        "totalCurrency": "USD",
+        "totalTransitTime": 18,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 1084,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 1084,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Kandla",
+            "code": "INIXY",
+            "country": "IN",
+            "lat": 23.007584426741747,
+            "lng": 70.22178274373722
+          },
+          "shippingType": "FCL",
+          "provider": "HLCU",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3440,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3990,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 15
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897589",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 5421,
+        "totalCurrency": "USD",
+        "totalTransitTime": 19,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mundra",
+            "code": null,
+            "country": "IN",
+            "lat": 22.8373674,
+            "lng": 69.725409
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": 5421,
+            "currency": "USD"
+          },
+          "totalPrice": 5421,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": 19,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Maersk",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897586",
+        "validityFrom": "2026-05-19",
+        "validityTo": "2026-06-02",
+        "individual": false,
+        "totalPrice": 4655,
+        "totalCurrency": "USD",
+        "totalTransitTime": 16,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "OOCL",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3761,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4311,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Dubai",
+            "code": "AEDXB",
+            "country": "AE",
+            "lat": 25.274739363227834,
+            "lng": 55.28745459519387
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897584",
+        "validityFrom": "2026-05-19",
+        "validityTo": "2026-06-02",
+        "individual": false,
+        "totalPrice": 4948,
+        "totalCurrency": "USD",
+        "totalTransitTime": 16,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mundra",
+            "code": null,
+            "country": "IN",
+            "lat": 22.8373674,
+            "lng": 69.725409
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": 4948,
+            "currency": "USD"
+          },
+          "totalPrice": 4948,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": 16,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "CU Lines",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897594",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 5084,
+        "totalCurrency": "USD",
+        "totalTransitTime": 16,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "CMA CGM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4190,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4740,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897587",
+        "validityFrom": "2026-05-20",
+        "validityTo": "2026-06-03",
+        "individual": false,
+        "totalPrice": 4923,
+        "totalCurrency": "USD",
+        "totalTransitTime": 17,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4029,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4579,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Bandar Abbas",
+            "code": "IRBND",
+            "country": "IR",
+            "lat": 27.1833333333,
+            "lng": 56.2833333333
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897597",
+        "validityFrom": "2026-05-28",
+        "validityTo": "2026-06-11",
+        "individual": false,
+        "totalPrice": 5610,
+        "totalCurrency": "USD",
+        "totalTransitTime": 17,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "OOCL",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4716,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 5266,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Abu Dhabi",
+            "code": "AEAUH",
+            "country": "AE",
+            "lat": 24.497793259718,
+            "lng": 54.3466186523437
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897588",
+        "validityFrom": "2026-05-20",
+        "validityTo": "2026-06-03",
+        "individual": false,
+        "totalPrice": 5329,
+        "totalCurrency": "USD",
+        "totalTransitTime": 18,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4435,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4985,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 15
+          }
+        },
+        {
+          "location": {
+            "name": "Kish Island",
+            "code": "IRKIH",
+            "country": "IR",
+            "lat": 26.55000056806633,
+            "lng": 54.01136010727663
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897592",
+        "validityFrom": "2026-05-18",
+        "validityTo": "2026-06-01",
+        "individual": false,
+        "totalPrice": 5315,
+        "totalCurrency": "USD",
+        "totalTransitTime": 20,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mundra",
+            "code": null,
+            "country": "IN",
+            "lat": 22.8373674,
+            "lng": 69.725409
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": 5315,
+            "currency": "USD"
+          },
+          "totalPrice": 5315,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": 20,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "Maersk",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897590",
+        "validityFrom": "2026-05-23",
+        "validityTo": "2026-06-06",
+        "individual": false,
+        "totalPrice": 6193,
+        "totalCurrency": "USD",
+        "totalTransitTime": 20,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 1084,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 1084,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Kandla",
+            "code": "INIXY",
+            "country": "IN",
+            "lat": 23.007584426741747,
+            "lng": 70.22178274373722
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4559,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 5109,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 17
+          }
+        },
+        {
+          "location": {
+            "name": "Dubai",
+            "code": "AEDXB",
+            "country": "AE",
+            "lat": 25.274739363227834,
+            "lng": 55.28745459519387
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897599",
+        "validityFrom": "2026-04-17",
+        "validityTo": "2026-05-04",
+        "individual": false,
+        "totalPrice": 4988,
+        "totalCurrency": "USD",
+        "totalTransitTime": 19,
+        "alternative": false,
+        "expired": true,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": false,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Sukhpar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.8369127,
+            "lng": 69.715455
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 1509,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 1509,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Ahmedabad",
+            "code": "INAMD",
+            "country": "IN",
+            "lat": 23.0606005311342,
+            "lng": 72.5564575195314
+          },
+          "shippingType": "FCL",
+          "provider": "Maersk",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 2466,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Documentation Fee - Origin",
+              "abbr": "ODF",
+              "price": 54,
+              "currency": "USD"
+            },
+            {
+              "name": "Terminal Handling Service - Origin",
+              "abbr": "THS-O",
+              "price": 122,
+              "currency": "USD"
+            },
+            {
+              "name": "Export Service",
+              "abbr": "ES",
+              "price": 9,
+              "currency": "USD"
+            },
+            {
+              "name": "Inland Haulage Export",
+              "abbr": "IHE",
+              "price": 290,
+              "currency": "USD"
+            },
+            {
+              "name": "Dry port Surcharge",
+              "abbr": "DpS",
+              "price": 65,
+              "currency": "USD"
+            },
+            {
+              "name": "Customs Port Costs - Origin",
+              "abbr": "CPC-O",
+              "price": 8,
+              "currency": "USD"
+            },
+            {
+              "name": "Documentation Fee Origin",
+              "abbr": "DFO",
+              "price": 56,
+              "currency": "USD"
+            },
+            {
+              "name": "Customs Visibility Origin",
+              "abbr": "CVO",
+              "price": 9,
+              "currency": "USD"
+            },
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3479,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 16
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897600",
+        "validityFrom": "2026-03-23",
+        "validityTo": "2026-04-06",
+        "individual": false,
+        "totalPrice": 5129,
+        "totalCurrency": "USD",
+        "totalTransitTime": 17,
+        "alternative": true,
+        "expired": true,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": false,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jamnagar",
+            "code": null,
+            "country": "IN",
+            "lat": 22.4732415,
+            "lng": 70.0552102
+          },
+          "shippingType": "LAND_FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Road freight",
+              "abbr": "RF",
+              "price": 344,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 344,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 1
+          }
+        },
+        {
+          "location": {
+            "name": "Mundra",
+            "code": "INMUN",
+            "country": "IN",
+            "lat": 22.795047722791168,
+            "lng": 69.74670210582782
+          },
+          "shippingType": "FCL",
+          "provider": "CMA CGM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4235,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [
+            {
+              "name": "Original Terminal Handling Charge",
+              "abbr": "OTHC",
+              "price": 400,
+              "currency": "USD"
+            },
+            {
+              "name": "Export service",
+              "abbr": "EXP",
+              "price": 150,
+              "currency": "USD"
+            }
+          ],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4785,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": 2,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Sharjah",
+            "code": "AESHJ",
+            "country": "AE",
+            "lat": 25.364184105503735,
+            "lng": 55.3847062436911
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    }
+  ]
+}

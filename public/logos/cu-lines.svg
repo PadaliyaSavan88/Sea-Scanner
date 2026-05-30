@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#1B6B9F"/>
+  <text x="32" y="30" text-anchor="middle" fill="white" font-size="18" font-family="Arial Black,Arial" font-weight="900">CU</text>
+  <text x="32" y="47" text-anchor="middle" fill="white" font-size="12" font-family="Arial,sans-serif" font-weight="700">LINES</text>
+</svg>

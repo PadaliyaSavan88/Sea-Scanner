@@ -1,0 +1,1666 @@
+{
+  "cachedAt": "2026-05-29T05:52:18.250Z",
+  "params": {
+    "from": "INNSA",
+    "to": "AEJEA",
+    "container": "20GP"
+  },
+  "rates": [
+    {
+      "general": {
+        "shipmentId": "56897626",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 3960,
+        "totalCurrency": "USD",
+        "totalTransitTime": 11,
+        "alternative": false,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Yang Ming",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3960,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3960,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 11
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897634",
+        "validityFrom": "2026-05-30",
+        "validityTo": "2026-06-09",
+        "individual": false,
+        "totalPrice": 2420,
+        "totalCurrency": "USD",
+        "totalTransitTime": 10,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": true,
+        "indicative": false,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "CMA CGM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 2420,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 2420,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 10
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897635",
+        "validityFrom": "2026-05-30",
+        "validityTo": "2026-06-09",
+        "individual": false,
+        "totalPrice": 2596,
+        "totalCurrency": "USD",
+        "totalTransitTime": 3,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Asyad",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 2596,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 2596,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 3
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897636",
+        "validityFrom": "2026-05-30",
+        "validityTo": "2026-06-09",
+        "individual": false,
+        "totalPrice": 2509,
+        "totalCurrency": "USD",
+        "totalTransitTime": 4,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Econship",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 2509,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 2509,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 4
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897637",
+        "validityFrom": "2026-05-30",
+        "validityTo": "2026-06-09",
+        "individual": false,
+        "totalPrice": 2420,
+        "totalCurrency": "USD",
+        "totalTransitTime": 5,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Trans Asia Line",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 2420,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 2420,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 5
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897631",
+        "validityFrom": "2026-05-18",
+        "validityTo": "2026-06-01",
+        "individual": false,
+        "totalPrice": 3457,
+        "totalCurrency": "USD",
+        "totalTransitTime": 4,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Hazira",
+            "code": "INHZR",
+            "country": "IN",
+            "lat": 21.1076,
+            "lng": 72.651155
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3457,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3457,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 4
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897633",
+        "validityFrom": "2026-05-27",
+        "validityTo": "2026-06-10",
+        "individual": false,
+        "totalPrice": 3419,
+        "totalCurrency": "USD",
+        "totalTransitTime": 12,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jawaharlal Nehru Port",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.97,
+            "lng": 72.9299999999998
+          },
+          "shippingType": "FCL",
+          "provider": "Trans Asia Line",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3419,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3419,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 12
+          }
+        },
+        {
+          "location": {
+            "name": "Jebel Ali",
+            "code": "AEJEA",
+            "country": "AE",
+            "lat": 25.019493486397167,
+            "lng": 55.051802823544676
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897625",
+        "validityFrom": "2026-05-29",
+        "validityTo": "2026-06-12",
+        "individual": false,
+        "totalPrice": 3449,
+        "totalCurrency": "USD",
+        "totalTransitTime": 14,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Maersk",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3449,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3449,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897621",
+        "validityFrom": "2026-05-22",
+        "validityTo": "2026-06-05",
+        "individual": false,
+        "totalPrice": 3980,
+        "totalCurrency": "USD",
+        "totalTransitTime": 13,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3980,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3980,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Bandar Abbas",
+            "code": "IRBND",
+            "country": "IR",
+            "lat": 27.1833333333,
+            "lng": 56.2833333333
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897627",
+        "validityFrom": "2026-05-22",
+        "validityTo": "2026-06-05",
+        "individual": false,
+        "totalPrice": 3996,
+        "totalCurrency": "USD",
+        "totalTransitTime": 14,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "HMM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3996,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3996,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897630",
+        "validityFrom": "2026-05-28",
+        "validityTo": "2026-06-11",
+        "individual": false,
+        "totalPrice": 4409,
+        "totalCurrency": "USD",
+        "totalTransitTime": 13,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Nhava Sheva",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.95,
+            "lng": 72.9666666666598
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4409,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4409,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Bandar Abbas",
+            "code": "IRBND",
+            "country": "IR",
+            "lat": 27.1833333333,
+            "lng": 56.2833333333
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897629",
+        "validityFrom": "2026-05-29",
+        "validityTo": "2026-06-10",
+        "individual": false,
+        "totalPrice": 3025,
+        "totalCurrency": "USD",
+        "totalTransitTime": 12,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": true,
+        "indicative": false,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jawaharlal Nehru Port",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.97,
+            "lng": 72.9299999999998
+          },
+          "shippingType": "FCL",
+          "provider": "CMA CGM",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3025,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3025,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 12
+          }
+        },
+        {
+          "location": {
+            "name": "Sohar",
+            "code": "OMSOH",
+            "country": "OM",
+            "lat": 24.333333333333,
+            "lng": 56.75
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897622",
+        "validityFrom": "2026-05-26",
+        "validityTo": "2026-06-09",
+        "individual": false,
+        "totalPrice": 3630,
+        "totalCurrency": "USD",
+        "totalTransitTime": 11,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jawaharlal Nehru Port",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.97,
+            "lng": 72.9299999999998
+          },
+          "shippingType": "FCL",
+          "provider": "ANL",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 3630,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 3630,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 11
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897624",
+        "validityFrom": "2026-05-28",
+        "validityTo": "2026-06-11",
+        "individual": false,
+        "totalPrice": 4228,
+        "totalCurrency": "USD",
+        "totalTransitTime": 11,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mumbai",
+            "code": "INBOM",
+            "country": "IN",
+            "lat": 19.046656981761096,
+            "lng": 72.83729440336688
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4228,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4228,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 11
+          }
+        },
+        {
+          "location": {
+            "name": "Abu Dhabi",
+            "code": "AEAUH",
+            "country": "AE",
+            "lat": 24.497793259718,
+            "lng": 54.3466186523437
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897620",
+        "validityFrom": "2026-05-21",
+        "validityTo": "2026-06-04",
+        "individual": false,
+        "totalPrice": 4144,
+        "totalCurrency": "USD",
+        "totalTransitTime": 12,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mumbai",
+            "code": "INBOM",
+            "country": "IN",
+            "lat": 19.046656981761096,
+            "lng": 72.83729440336688
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4144,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4144,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 12
+          }
+        },
+        {
+          "location": {
+            "name": "Dubai",
+            "code": "AEDXB",
+            "country": "AE",
+            "lat": 25.274739363227834,
+            "lng": 55.28745459519387
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897623",
+        "validityFrom": "2026-05-28",
+        "validityTo": "2026-06-11",
+        "individual": false,
+        "totalPrice": 4594,
+        "totalCurrency": "USD",
+        "totalTransitTime": 11,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Mumbai",
+            "code": "INBOM",
+            "country": "IN",
+            "lat": 19.046656981761096,
+            "lng": 72.83729440336688
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4594,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4594,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 11
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897628",
+        "validityFrom": "2026-05-22",
+        "validityTo": "2026-06-05",
+        "individual": false,
+        "totalPrice": 4325,
+        "totalCurrency": "USD",
+        "totalTransitTime": 13,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jawaharlal Nehru Port",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.97,
+            "lng": 72.9299999999998
+          },
+          "shippingType": "FCL",
+          "provider": "Cordelia",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4325,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4325,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 13
+          }
+        },
+        {
+          "location": {
+            "name": "Khor Al Fakkan",
+            "code": "AEKLF",
+            "country": "AE",
+            "lat": 25.36170303928773,
+            "lng": 56.3474418977719
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    },
+    {
+      "general": {
+        "shipmentId": "56897632",
+        "validityFrom": "2026-05-23",
+        "validityTo": "2026-06-06",
+        "individual": false,
+        "totalPrice": 4459,
+        "totalCurrency": "USD",
+        "totalTransitTime": 14,
+        "alternative": true,
+        "expired": false,
+        "spaceGuarantee": false,
+        "spot": false,
+        "indicative": true,
+        "queryShippingType": "FCL"
+      },
+      "points": [
+        {
+          "location": {
+            "name": "Jawaharlal Nehru Port",
+            "code": "INNSA",
+            "country": "IN",
+            "lat": 18.97,
+            "lng": 72.9299999999998
+          },
+          "shippingType": "FCL",
+          "provider": "Carrier TBN",
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [
+            {
+              "name": "Ocean Freight",
+              "abbr": null,
+              "price": 4459,
+              "currency": "USD"
+            }
+          ],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 4459,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": 14
+          }
+        },
+        {
+          "location": {
+            "name": "Bandar Abbas",
+            "code": "IRBND",
+            "country": "IR",
+            "lat": 27.1833333333,
+            "lng": 56.2833333333
+          },
+          "shippingType": "FCL",
+          "provider": null,
+          "loads": [
+            {
+              "unit": "20' Standard",
+              "amount": "1",
+              "type": "container"
+            }
+          ],
+          "routeTariff": [],
+          "pointTariff": [],
+          "lumpsumTariff": {
+            "name": null,
+            "abbr": null,
+            "price": null,
+            "currency": null
+          },
+          "totalPrice": 0,
+          "totalCurrency": "USD",
+          "transitTime": {
+            "rate": null,
+            "port": null,
+            "route": null
+          }
+        }
+      ]
+    }
+  ]
+}
