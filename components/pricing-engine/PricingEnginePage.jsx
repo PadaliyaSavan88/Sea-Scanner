@@ -115,21 +115,23 @@ export default function PricingEnginePage() {
       <PEResultsHeader rows={carriers} search={search} />
       <PEAIStrip />
 
-      <div className="grid grid-cols-12 gap-4 mt-4">
-        <div className="col-span-12 xl:col-span-9 min-w-0">
-          <PEComparisonTable
-            rows={carriers}
-            search={search}
-            loading={loading}
-            dataSource={dataSource}
-            cachedAt={cachedAt}
-            onOpenBreakdown={setQuoteCarrier}
-          />
-        </div>
-        <aside className="col-span-12 xl:col-span-3">
-          <PEAnalyticsRail />
-        </aside>
+      <div className="mt-4">
+        <PEComparisonTable
+          rows={carriers}
+          search={search}
+          loading={loading}
+          dataSource={dataSource}
+          cachedAt={cachedAt}
+          onOpenBreakdown={setQuoteCarrier}
+        />
       </div>
+
+      {/* Analytics rail hidden for now — Lane Intelligence, AI Recommendations,
+          Carrier Reliability, Port Congestion cards
+      <aside>
+        <PEAnalyticsRail />
+      </aside>
+      */}
 
       <PEQuoteDrawer carrier={quoteCarrier} onClose={() => setQuoteCarrier(null)} />
     </div>

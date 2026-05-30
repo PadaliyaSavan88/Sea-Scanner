@@ -101,12 +101,6 @@ export default function PEComparisonTable({ rows, onOpenBreakdown, loading, sear
               <Th sticky={{ left: 0, minWidth: 28 }} style={{ width: 28 }}><input type="checkbox" /></Th>
               <Th k="name" sticky={{ left: 28, minWidth: 280 }}>Carrier</Th>
               <Th k="ocean" align="right">Ocean</Th>
-              <Th k="baf" align="right">BAF</Th>
-              <Th k="caf" align="right">CAF</Th>
-              <Th k="thc" align="right">THC</Th>
-              <Th k="doc" align="right">Doc</Th>
-              <Th k="isps" align="right">ISPS</Th>
-              <Th k="pss" align="right">PSS</Th>
               <Th k="total" align="right">Landed</Th>
               <Th k="transit">Transit</Th>
               <Th>ETD / ETA</Th>
@@ -114,9 +108,15 @@ export default function PEComparisonTable({ rows, onOpenBreakdown, loading, sear
               <Th>Validity</Th>
               <Th>Route</Th>
               <Th>Vessel · Voyage</Th>
+              <Th k="isps" align="right">ISPS</Th>
+              <Th k="pss" align="right">PSS</Th>
               <Th>Cutoff</Th>
               <Th k="frequency">Freq</Th>
               <Th k="rel">Reliability</Th>
+              <Th k="baf" align="right">BAF</Th>
+              <Th k="caf" align="right">CAF</Th>
+              <Th k="thc" align="right">THC</Th>
+              <Th k="doc" align="right">Doc</Th>
               <Th sticky={{ right: 0, minWidth: 120 }}></Th>
             </tr>
           </thead>
@@ -150,12 +150,6 @@ export default function PEComparisonTable({ rows, onOpenBreakdown, loading, sear
                       </div>
                     </td>
                     <td className="num text-right font-semibold">${c.ocean.toLocaleString()}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.baf}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.caf}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.thc}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.doc}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.isps}</td>
-                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>{c.pss ? '$' + c.pss : '—'}</td>
                     <td className="num text-right font-bold" style={{ color: isAI ? 'var(--blue-bright)' : isCheap ? 'var(--orange)' : 'var(--text)' }}>${c.total.toLocaleString()}</td>
                     <td className="num">{c.transit}d</td>
                     <td>
@@ -175,6 +169,8 @@ export default function PEComparisonTable({ rows, onOpenBreakdown, loading, sear
                         <div className="font-mono text-[10px]" style={{ color: 'var(--text-3)' }}>{c.voyage}</div>
                       </div>
                     </td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.isps}</td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>{c.pss ? '$' + c.pss : '—'}</td>
                     <td className="num text-[11px]" style={{ color: 'var(--text-2)' }}>{c.cutoff}</td>
                     <td className="num" style={{ color: 'var(--text-2)' }}>{c.frequency}</td>
                     <td>
@@ -183,6 +179,10 @@ export default function PEComparisonTable({ rows, onOpenBreakdown, loading, sear
                         <span className="num text-[11px]" style={{ color: 'var(--text-2)' }}>{c.rel}</span>
                       </div>
                     </td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.baf}</td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.caf}</td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.thc}</td>
+                    <td className="num text-right" style={{ color: 'var(--text-2)' }}>${c.doc}</td>
                     <td style={{ position: 'sticky', right: 0, background: isAI ? 'color-mix(in oklab, var(--blue) 6%, var(--card))' : 'var(--card)', zIndex: 4 }}>
                       <div className="flex items-center gap-1 justify-end">
                         <button onClick={() => setPinned({ ...pinned, [c.code]: !isPinned })} className="btn btn-ghost" style={{ padding: '6px 7px', color: isPinned ? 'var(--orange)' : undefined }} title={isPinned ? 'Unpin' : 'Pin'}><Icon name="pin" size={13} /></button>
