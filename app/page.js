@@ -6,10 +6,18 @@ import Topbar from '@/components/layout/Topbar';
 import Footer from '@/components/layout/Footer';
 import DashboardView from '@/components/dashboard/DashboardView';
 import PricingEnginePage from '@/components/pricing-engine/PricingEnginePage';
+import CarriersPage  from '@/components/carriers/CarriersPage';
+import AgentsPage    from '@/components/carriers/AgentsPage';
+import ClientsPage   from '@/components/crm/ClientsPage';
+import LeadsPage     from '@/components/crm/LeadsPage';
+import RFQsPage          from '@/components/rfq/RFQsPage';
+import AgentAccountsPage from '@/components/agent/AgentAccountsPage';
+import QuotationsPage    from '@/components/quotations/QuotationsPage';
 
 export default function Page() {
-  const [theme, setTheme] = useState('light');
-  const [active, setActive] = useState('Dashboard');
+  const [theme,      setTheme]      = useState('light');
+  const [active,     setActive]     = useState('Dashboard');
+  const [rfqPrefill, setRfqPrefill] = useState(null);
 
   // Hydrate from localStorage after mount (SSR-safe)
   useEffect(() => {
@@ -31,6 +39,11 @@ export default function Page() {
 
   const toggle = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
 
+  function handleCreateRFQ(lead) {
+    setRfqPrefill(lead);
+    setActive('RFQs');
+  }
+
   return (
     <div className="page-bg relative">
       <div className="absolute inset-0 grid-overlay opacity-30 pointer-events-none" />
@@ -38,7 +51,16 @@ export default function Page() {
         <Sidebar active={active} onNav={setActive} />
         <main className="flex-1 min-w-0">
           <Topbar theme={theme} onToggleTheme={toggle} active={active} />
-          {active === 'Pricing Engine' ? <PricingEnginePage /> : <DashboardView />}
+          {active === 'Pricing Engine'  ? <PricingEnginePage />
+            : active === 'Quotations'      ? <QuotationsPage />
+            : active === 'Clients'        ? <ClientsPage />
+            : active === 'Leads'          ? <LeadsPage onCreateRFQ={handleCreateRFQ} />
+            : active === 'RFQs'           ? <RFQsPage prefill={rfqPrefill} onPrefillConsumed={() => setRfqPrefill(null)} />
+            : active === 'Shipping Lines' ? <CarriersPage />
+            : active === 'Carrier Agents'  ? <AgentsPage />
+            : active === 'Agent Accounts'  ? <AgentAccountsPage />
+            : <DashboardView />
+          }
           <Footer />
         </main>
       </div>

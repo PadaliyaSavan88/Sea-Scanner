@@ -1,0 +1,57 @@
+[
+  {
+    "id": "d1e2f3a4-0001-0000-0000-000000000001",
+    "name": "Alphachem Industries",
+    "type": "Importer",
+    "country": "India",
+    "status": "active",
+    "website": "alphachem.in",
+    "notes": "Primary importer of industrial chemicals. High-volume FCL shipper on Asia-ME lane.",
+    "createdAt": "2025-02-01T08:00:00.000Z",
+    "updatedAt": "2025-02-01T08:00:00.000Z"
+  },
+  {
+    "id": "d1e2f3a4-0002-0000-0000-000000000002",
+    "name": "Transco Gulf",
+    "type": "Exporter",
+    "country": "UAE",
+    "status": "active",
+    "website": "transcogulf.ae",
+    "notes": "Exports petrochemicals and plastics from Jebel Ali to European markets.",
+    "createdAt": "2025-02-01T08:00:00.000Z",
+    "updatedAt": "2025-02-01T08:00:00.000Z"
+  },
+  {
+    "id": "d1e2f3a4-0003-0000-0000-000000000003",
+    "name": "PrimeMover Logistics",
+    "type": "Freight Forwarder",
+    "country": "Singapore",
+    "status": "active",
+    "website": "primemover.sg",
+    "notes": "Singapore-based FF. Handles consolidation and trans-shipment through SGSIN hub.",
+    "createdAt": "2025-02-01T08:00:00.000Z",
+    "updatedAt": "2025-02-01T08:00:00.000Z"
+  },
+  {
+    "id": "d1e2f3a4-0004-0000-0000-000000000004",
+    "name": "BlueStar Trading",
+    "type": "Importer",
+    "country": "Germany",
+    "status": "active",
+    "website": "bluestar-trading.de",
+    "notes": "Imports consumer electronics from China and India into Hamburg.",
+    "createdAt": "2025-02-01T08:00:00.000Z",
+    "updatedAt": "2025-02-01T08:00:00.000Z"
+  },
+  {
+    "id": "d1e2f3a4-0005-0000-0000-000000000005",
+    "name": "Nexus NVOCC",
+    "type": "NVOCC",
+    "country": "India",
+    "status": "inactive",
+    "website": "",
+    "notes": "Mumbai-based NVOCC. Account under review — pending rate agreement renewal.",
+    "createdAt": "2025-02-01T08:00:00.000Z",
+    "updatedAt": "2025-02-01T08:00:00.000Z"
+  }
+]

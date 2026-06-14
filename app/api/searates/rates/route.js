@@ -26,6 +26,18 @@ import { getToken }       from '@/lib/searates/auth';
 import { normalizeRates } from '@/lib/searates/normalize';
 import { PE_PORTS }       from '@/lib/data/ports';
 import { readCache, writeCache, cacheExists } from '@/lib/searates/cache';
+import { requireSession, ORG_ROLES } from '../../lib/session';
+import { backendFetchAs } from '@/lib/backend';
+
+async function trackSearch(orgToken) {
+  if (!orgToken) return;
+  try {
+    await backendFetchAs('/usage/track', orgToken, {
+      method: 'POST',
+      body: JSON.stringify({ event: 'api_search' }),
+    });
+  } catch { /* non-critical */ }
+}
 
 const GQL_ENDPOINT = 'https://rates.searates.com/graphql';
 
@@ -93,6 +105,7 @@ const GQL_QUERY = `
 
 export async function POST(request) {
   try {
+    const session = await requireSession(ORG_ROLES);
     const body = await request.json();
     const { from, to, container = '40HQ' } = body;
 
@@ -103,7 +116,8 @@ export async function POST(request) {
     // ── 1. Built-in mock (dev shortcut, ignores cache entirely) ───────────────
     if (process.env.SEARATES_MOCK === 'true') {
       const { getMockRates } = await import('@/lib/searates/mock');
-      const carriers = normalizeRates(getMockRates(), container, to);
+      const carriers = normalizeRates(getMockRates(from, to, container), container, to);
+      trackSearch(session.backendToken);
       return NextResponse.json({ carriers, source: 'mock', count: carriers.length });
     }
 
@@ -112,6 +126,7 @@ export async function POST(request) {
       const cached = readCache(from, to, container);
       if (cached) {
         const carriers = normalizeRates(cached.rates, container, to);
+        trackSearch(session.backendToken);
         return NextResponse.json({
           carriers,
           source:   'cache',
@@ -209,6 +224,7 @@ export async function POST(request) {
     writeCache(from, to, container, rates);
 
     const carriers = normalizeRates(rates, container, to);
+    trackSearch(session.backendToken);
     return NextResponse.json({ carriers, source: 'live', count: carriers.length });
 
   } catch (err) {

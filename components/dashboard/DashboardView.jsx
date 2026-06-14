@@ -1,5 +1,6 @@
 'use client';
 
+import { useState, useEffect } from 'react';
 import Icon from '@/components/ui/Icon';
 import KpiRow from './KpiRow';
 import SurchargeStrip from './SurchargeStrip';
@@ -15,7 +16,24 @@ import AiAssistant from './AiAssistant';
 import TariffUpload from './TariffUpload';
 import QuotationWorkflow from './QuotationWorkflow';
 
+function greeting() {
+  const h = new Date().getHours();
+  if (h < 12) return 'Good morning';
+  if (h < 17) return 'Good afternoon';
+  return 'Good evening';
+}
+
 export default function DashboardView() {
+  const [stats, setStats] = useState(null);
+  const [me,    setMe]    = useState(null);
+
+  useEffect(() => {
+    fetch('/api/auth/me').then((r) => r.json()).then((d) => { if (d.email) setMe(d); }).catch(() => {});
+    fetch('/api/system/stats').then((r) => r.json()).then((d) => { if (!d.error) setStats(d); }).catch(() => {});
+  }, []);
+
+  const displayName = me?.email?.split('@')[0] || 'there';
+
   return (
     <>
       {/* Page heading */}
@@ -27,20 +45,25 @@ export default function DashboardView() {
               <span className="pulse-dot" style={{ width: 5, height: 5 }} /> All systems normal
             </span>
           </div>
-          <h1 className="text-[26px] font-extrabold tracking-tight">Good morning, Arjun.</h1>
+          <h1 className="text-[26px] font-extrabold tracking-tight">{greeting()}, {displayName}.</h1>
           <p className="text-[13px]" style={{ color: 'var(--text-2)' }}>
-            Rates for <span className="font-semibold" style={{ color: 'var(--text)' }}>9 carriers</span> refreshed at 09:14 GMT.
-            Susea AI flagged <span style={{ color: 'var(--amber)' }}>3 anomalies</span> overnight — pre-Eid front-loading wound down on <span style={{ color: 'var(--text)' }}>INNSA→AEJEA</span>.
+            {stats ? (
+              <>
+                <span className="font-semibold" style={{ color: 'var(--text)' }}>{stats.carriers} carriers</span> ·{' '}
+                <span className="font-semibold" style={{ color: 'var(--text)' }}>{stats.openRfqs} open RFQs</span> ·{' '}
+                <span className="font-semibold" style={{ color: 'var(--text)' }}>{stats.clients} clients</span> ·{' '}
+                <span className="font-semibold" style={{ color: 'var(--text)' }}>{stats.leads} leads</span>
+              </>
+            ) : 'Loading workspace stats…'}
           </p>
         </div>
         <div className="flex items-center gap-2 shrink-0 flex-wrap">
-          <button className="btn whitespace-nowrap"><Icon name="calendar" size={13} /> Jun 03 – Jun 17</button>
           <button className="btn whitespace-nowrap"><Icon name="filter" size={13} /> Workspace · All</button>
           <button className="btn btn-accent whitespace-nowrap"><Icon name="radar" size={13} /> New rate request</button>
         </div>
       </div>
 
-      <KpiRow />
+      <KpiRow stats={stats} />
       <div className="mb-5"><SurchargeStrip /></div>
       <PricingEngineWidget />
       <CarrierTable />

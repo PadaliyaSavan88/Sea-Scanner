@@ -20,7 +20,9 @@ export default function KpiCard({ label, value, prefix, suffix, decimals = 0, tr
       <div className="flex items-end justify-between gap-2 relative">
         <div className="min-w-0">
           <div className="text-[24px] font-bold tracking-tight leading-none whitespace-nowrap">
-            <Counter to={value} prefix={prefix} suffix={suffix} decimals={decimals} />
+            {typeof value === 'number'
+              ? <Counter to={value} prefix={prefix} suffix={suffix} decimals={decimals} />
+              : <span className="font-mono tabular-nums">{value}</span>}
           </div>
           {hint && <div className="text-[10.5px] mt-1.5 truncate" style={{ color: 'var(--text-3)' }}>{hint}</div>}
         </div>

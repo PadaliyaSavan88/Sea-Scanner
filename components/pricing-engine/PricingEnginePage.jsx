@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Icon from '@/components/ui/Icon';
 import { PE_CARRIERS } from '@/lib/data/carriers';
 import { PE_PORTS } from '@/lib/data/ports';
@@ -8,8 +8,11 @@ import PESearchHero from './PESearchHero';
 import PEResultsHeader from './PEResultsHeader';
 import PEAIStrip from './PEAIStrip';
 import PEComparisonTable from './PEComparisonTable';
-import PEAnalyticsRail from './PEAnalyticsRail';
 import PEQuoteDrawer from './PEQuoteDrawer';
+import FreshnessChip from './FreshnessChip';
+import RateHistoryPanel from './RateHistoryPanel';
+
+const TWO_HOURS_MS = 2 * 60 * 60 * 1000;
 
 export default function PricingEnginePage() {
   const [search, setSearch] = useState({
@@ -21,43 +24,78 @@ export default function PricingEnginePage() {
   });
   const [quoteCarrier, setQuoteCarrier] = useState(null);
 
-  // Live carrier data — starts with mock/static carriers, replaced on each search
-  const [carriers,    setCarriers]   = useState(PE_CARRIERS);
-  const [loading,     setLoading]    = useState(false);
-  const [error,       setError]      = useState(null);
-  const [dataSource,  setDataSource] = useState(null);  // 'live' | 'cache' | 'mock' | null
-  const [cachedAt,    setCachedAt]   = useState(null);  // ISO string when served from cache
+  const [carriers,   setCarriers]   = useState(PE_CARRIERS);
+  const [loading,    setLoading]    = useState(false);
+  const [error,      setError]      = useState(null);
+  const [dataSource, setDataSource] = useState(null);
+  const [fetchedAt,  setFetchedAt]  = useState(null);
+
+  // When origin/destination/container changes, check DB for a fresh cached result
+  useEffect(() => {
+    checkDbCache(search.origin.code, search.destination.code, search.container);
+  }, [search.origin.code, search.destination.code, search.container]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function checkDbCache(fromCode, toCode, container) {
+    try {
+      const res  = await fetch(`/api/rate-searches/latest?from=${fromCode}&to=${toCode}&container=${container}`);
+      const data = await res.json();
+      if (!res.ok || !data.search?.results?.length) return;
+      const ageMs = Date.now() - new Date(data.search.fetchedAt).getTime();
+      if (ageMs < TWO_HOURS_MS) {
+        setCarriers(data.search.results);
+        setDataSource(data.search.source || 'cache');
+        setFetchedAt(data.search.fetchedAt);
+      }
+    } catch { /* ignore — just show existing carriers */ }
+  }
 
   async function handleSearch({ container, shipType }) {
     setLoading(true);
     setError(null);
 
+    const ct = container || search.container;
+
     try {
-      const res = await fetch('/api/searates/rates', {
-        method: 'POST',
+      const res  = await fetch('/api/searates/rates', {
+        method:  'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+        body:    JSON.stringify({
           from:      search.origin.code,
           to:        search.destination.code,
-          container: container || search.container,
-          shipType:  shipType  || search.shipType,
+          container: ct,
+          shipType:  shipType || search.shipType,
         }),
       });
 
       const data = await res.json();
 
-      if (!res.ok || data.error) {
-        throw new Error(data.error || `API error ${res.status}`);
-      }
+      if (!res.ok || data.error) throw new Error(data.error || `API error ${res.status}`);
 
       if (!data.carriers?.length) {
         setError(data.error || 'No rates found for this lane. Try a different origin, destination, or date.');
-        // Keep the existing carriers visible
       } else {
         setCarriers(data.carriers);
         setDataSource(data.source || null);
-        setCachedAt(data.cachedAt || null);
-        if (data.warning) setError(data.warning); // non-fatal warning (e.g. cache fallback)
+        if (data.warning) setError(data.warning);
+
+        const now = new Date().toISOString();
+        setFetchedAt(now);
+
+        // Persist to DB (fire-and-forget)
+        fetch('/api/rate-searches', {
+          method:  'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body:    JSON.stringify({
+            fromCode:  search.origin.code,
+            fromName:  search.origin.name,
+            toCode:    search.destination.code,
+            toName:    search.destination.name,
+            container: ct,
+            results:   data.carriers,
+            fetchedAt: now,
+            source:    data.source || null,
+          }),
+        }).catch(() => {});
       }
     } catch (err) {
       console.error('[PricingEnginePage] search error:', err);
@@ -65,6 +103,15 @@ export default function PricingEnginePage() {
     } finally {
       setLoading(false);
     }
+  }
+
+  // Restore a search from the history panel
+  async function handleRestoreHistory(historyItem) {
+    const origin = PE_PORTS.find((p) => p.code === historyItem.fromCode);
+    const dest   = PE_PORTS.find((p) => p.code === historyItem.toCode);
+    if (!origin || !dest) return;
+    setSearch((s) => ({ ...s, origin, destination: dest, container: historyItem.container }));
+    // checkDbCache useEffect will fire automatically via the state update above
   }
 
   return (
@@ -112,28 +159,39 @@ export default function PricingEnginePage() {
         </div>
       )}
 
+      {/* Freshness indicator */}
+      {fetchedAt && !loading && (
+        <div className="mt-3">
+          <FreshnessChip
+            fetchedAt={fetchedAt}
+            source={dataSource}
+            onRefresh={() => handleSearch({ container: search.container, shipType: search.shipType })}
+            loading={loading}
+          />
+        </div>
+      )}
+
       <PEResultsHeader rows={carriers} search={search} />
       <PEAIStrip />
 
-      <div className="mt-4">
-        <PEComparisonTable
-          rows={carriers}
-          search={search}
-          loading={loading}
-          dataSource={dataSource}
-          cachedAt={cachedAt}
-          onOpenBreakdown={setQuoteCarrier}
-        />
+      {/* Results + History side panel */}
+      <div className="mt-4 flex gap-4 items-start">
+        <div className="flex-1 min-w-0">
+          <PEComparisonTable
+            rows={carriers}
+            search={search}
+            loading={loading}
+            dataSource={dataSource}
+            cachedAt={fetchedAt}
+            onOpenBreakdown={setQuoteCarrier}
+          />
+        </div>
+        <aside className="shrink-0" style={{ width: 240 }}>
+          <RateHistoryPanel onRestore={handleRestoreHistory} />
+        </aside>
       </div>
 
-      {/* Analytics rail hidden for now — Lane Intelligence, AI Recommendations,
-          Carrier Reliability, Port Congestion cards
-      <aside>
-        <PEAnalyticsRail />
-      </aside>
-      */}
-
-      <PEQuoteDrawer carrier={quoteCarrier} onClose={() => setQuoteCarrier(null)} />
+      <PEQuoteDrawer carrier={quoteCarrier} search={search} onClose={() => setQuoteCarrier(null)} />
     </div>
   );
 }

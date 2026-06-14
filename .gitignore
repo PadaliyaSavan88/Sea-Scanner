@@ -2,3 +2,4 @@
 /.next
 /node_modules
 /CLAUDE.md
+/.env.local

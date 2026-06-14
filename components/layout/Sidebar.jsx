@@ -5,7 +5,22 @@ import Icon from '@/components/ui/Icon';
 const groups = [
   {
     label: 'Operate', items: [
-      { id: 'Pricing Engine', icon: 'radar' },
+      { id: 'Pricing Engine', icon: 'radar'     },
+      { id: 'Quotations',     icon: 'file-text' },
+    ],
+  },
+  {
+    label: 'CRM', items: [
+      { id: 'Clients',         icon: 'building'   },
+      { id: 'Leads',           icon: 'target'     },
+      { id: 'RFQs',            icon: 'file-text'  },
+    ],
+  },
+  {
+    label: 'Manage', items: [
+      { id: 'Shipping Lines',  icon: 'building-2' },
+      { id: 'Carrier Agents',  icon: 'users'      },
+      { id: 'Agent Accounts',  icon: 'user-check' },
     ],
   },
 ];
